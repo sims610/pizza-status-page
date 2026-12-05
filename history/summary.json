@@ -1,22 +1,22 @@
 [
   {
     "name": "JWT Pizza",
-    "url": "https://pizza.byucanadian",
-    "icon": "https://icons.duckduckgo.com/ip3/pizza.byucanadian.ico",
+    "url": "https://pizza.byucanadian.click",
+    "icon": "https://icons.duckduckgo.com/ip3/pizza.byucanadian.click.ico",
     "slug": "jwt-pizza",
-    "status": "down",
-    "uptime": "73.03%",
-    "uptimeDay": "73.03%",
-    "uptimeWeek": "73.03%",
-    "uptimeMonth": "73.03%",
-    "uptimeYear": "73.03%",
-    "time": 0,
-    "timeDay": 0,
-    "timeWeek": 0,
-    "timeMonth": 0,
-    "timeYear": 0,
+    "status": "up",
+    "uptime": "3.39%",
+    "uptimeDay": "3.39%",
+    "uptimeWeek": "3.39%",
+    "uptimeMonth": "3.39%",
+    "uptimeYear": "3.39%",
+    "time": 107,
+    "timeDay": 107,
+    "timeWeek": 107,
+    "timeMonth": 107,
+    "timeYear": 107,
     "dailyMinutesDown": {
-      "2026-12-05": 0
+      "2026-12-05": 12
     }
   }
 ]
